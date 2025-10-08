@@ -21,6 +21,8 @@ print(set(e2f))
 life = {"animals" : {"cats" : ["Henri", "Grumpy", "Lucy"], "octopi" : {}, "emus" : {}}, "plants" : {}, "other" : {}}
 
 #8-7
+print(life.keys())
+print(list(life.keys()))
 
 #8-8
 
