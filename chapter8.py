@@ -39,5 +39,9 @@ odd = {number for number in range(10) if number % 2 == 1}
 print(odd)
 
 #8-12
+keys = ("optimist", "pessimist", "troll")
+values = ("The glass is half full", "The glass is half empty", "How did you got a glass?")
+tuples = dict(zip(keys, values))
+print(tuples)
 
 #8-13
