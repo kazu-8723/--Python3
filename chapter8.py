@@ -31,6 +31,8 @@ print(life["animals"].keys())
 print(life["animals"]["cats"])
 
 #8-10
+squares = {key :key * key for key in range(10)}
+print(squares)
 
 #8-11
 
