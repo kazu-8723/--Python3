@@ -18,7 +18,7 @@ print(f2e["chien"])
 print(set(e2f))
 
 #8-6
-
+life = {"animals" : {"cats" : ["Henri", "Grumpy", "Lucy"], "octopi" : {}, "emus" : {}}, "plants" : {}, "other" : {}}
 
 #8-7
 
