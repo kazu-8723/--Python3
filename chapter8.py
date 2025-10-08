@@ -35,6 +35,8 @@ squares = {key :key * key for key in range(10)}
 print(squares)
 
 #8-11
+odd = {number for number in range(10) if number % 2 == 1}
+print(odd)
 
 #8-12
 
