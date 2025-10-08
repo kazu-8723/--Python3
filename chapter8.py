@@ -28,6 +28,7 @@ print(list(life.keys()))
 print(life["animals"].keys())
 
 #8-9
+print(life["animals"]["cats"])
 
 #8-10
 
