@@ -15,7 +15,7 @@ print(f2e)
 print(f2e["chien"])
 
 #8-5
-print(set(e2f))
+print(set(e2f.keys()))
 
 #8-6
 life = {"animals" : {"cats" : ["Henri", "Grumpy", "Lucy"], "octopi" : {}, "emus" : {}}, "plants" : {}, "other" : {}}
@@ -25,7 +25,7 @@ print(life.keys())
 print(list(life.keys()))
 
 #8-8
-print(life["animals"].keys())
+print(life["animals"].keys()) #animalsのkeyを表示するからlife["animals"]
 
 #8-9
 print(life["animals"]["cats"])
@@ -45,3 +45,7 @@ tuples = dict(zip(keys, values))
 print(tuples)
 
 #8-13
+titles = ["Creature", "Crewel", "Shark"]
+plots = ["monster", "shop", "exits"]
+abc = dict(zip(titles, plots))
+print(abc)
