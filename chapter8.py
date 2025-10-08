@@ -15,8 +15,10 @@ print(f2e)
 print(f2e["chien"])
 
 #8-5
+print(set(e2f))
 
 #8-6
+
 
 #8-7
 
